@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Contact | Top Tier Solutions NY, Request a Cleaning Quote</title>
+<meta name="description" content="Request a professional commercial cleaning quote from Top Tier Solutions NY. Call (646) 489-3374 or send a message. East Elmhurst, Queens, serving NYC, NJ & CT, 24/7.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="icon" type="image/png" href="assets/logo.png">
+<link rel="stylesheet" href="css/style.css">
+<style>
+  .field{display:flex;flex-direction:column;gap:7px;margin-bottom:18px}
+  .field label{font-size:.74rem;letter-spacing:.1em;text-transform:uppercase;font-weight:600;color:var(--ink-60)}
+  .field input,.field select,.field textarea{
+    font-family:var(--font-sans);font-size:1rem;color:var(--ink);
+    background:rgba(255,255,255,.5);border:1px solid var(--line);border-radius:var(--radius);
+    padding:14px 16px;transition:border .3s,background .3s;width:100%;
+  }
+  .field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--ink);background:rgba(255,255,255,.85)}
+  .field textarea{resize:vertical;min-height:130px}
+  .two{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+  @media(max-width:600px){.two{grid-template-columns:1fr}}
+  #formNote{margin-top:14px;color:var(--brass-deep);font-weight:600;font-size:.95rem}
+  .info-item{padding:26px 0;border-bottom:1px solid var(--line)}
+  .info-item h4{font-family:var(--font-sans);font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;color:var(--brass);margin-bottom:10px;font-weight:600}
+  .info-item p,.info-item a{font-family:var(--font-serif);font-size:1.35rem;color:var(--ink)}
+</style>
+</head>
+<body>
+
+<header class="header">
+  <div class="container nav">
+    <a href="index.html" class="brand"><img src="assets/logo.png" alt="Top Tier Solutions NY Janitorial Services"></a>
+    <nav class="nav-group">
+      <a href="about.html" class="nav-pill">About</a>
+      <a href="services.html" class="nav-pill">Services</a>
+      <a href="gallery.html" class="nav-pill">Our Work</a>
+    </nav>
+    <div class="nav-right">
+      <a href="contact.html" class="nav-pill active">Contact</a>
+      <button class="burger" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<div class="mobile-menu">
+  <a href="about.html">About</a><a href="services.html">Services</a><a href="gallery.html">Our Work</a><a href="contact.html">Contact</a>
+</div>
+
+<section class="pagehero">
+  <div class="container reveal">
+    <div class="crumb">Home &nbsp;/&nbsp; Contact</div>
+    <h1>Let's talk<br>about your space.</h1>
+    <p class="lead">Tell us what you need and we'll respond as soon as possible with a professional quote.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="split" style="align-items:start;gap:72px">
+
+      <!-- FORM -->
+      <div class="reveal">
+        <span class="eyebrow">Request a Consultation</span>
+        <h2 class="title" style="margin-bottom:28px">Send us a message</h2>
+        <form id="quoteForm">
+          <div class="two">
+            <div class="field"><label for="fn">First name</label><input id="fn" name="fn" type="text" placeholder="Jane"></div>
+            <div class="field"><label for="ln">Last name</label><input id="ln" name="ln" type="text" placeholder="Doe"></div>
+          </div>
+          <div class="field"><label for="em">Email *</label><input id="em" name="em" type="email" required placeholder="jane@company.com"></div>
+          <div class="field"><label for="ph">Phone</label><input id="ph" name="ph" type="tel" placeholder="(646) 000-0000"></div>
+          <div class="field"><label for="topic">How can we help you? *</label>
+            <select id="topic" name="topic" required>
+              <option value="">Select a topic</option>
+              <option>General Commercial Cleaning</option>
+              <option>Floor Stripping &amp; Waxing</option>
+              <option>Concrete Polishing</option>
+              <option>Porter Service</option>
+              <option>Deep / Post-Construction Cleaning</option>
+              <option>Carpet Cleaning &amp; Extraction</option>
+              <option>One-Off Special Project</option>
+              <option>Other</option>
+            </select>
+          </div>
+          <div class="field"><label for="msg">Message *</label><textarea id="msg" name="msg" required placeholder="Tell us about your facility, square footage, and schedule..."></textarea></div>
+          <button type="submit" class="btn">Submit Request <span class="arr">&rarr;</span></button>
+          <p id="formNote"></p>
+        </form>
+      </div>
+
+      <!-- INFO -->
+      <div class="reveal">
+        <span class="eyebrow">Direct Contact</span>
+        <h2 class="title" style="margin-bottom:10px">Reach us anytime</h2>
+        <div class="info-item"><h4>Headquarters</h4><p>3129 70th Street<br>East Elmhurst, NY 11370</p></div>
+        <div class="info-item"><h4>Direct Line</h4><a href="tel:+16464893374">(646) 489-3374</a></div>
+        <div class="info-item"><h4>Email</h4><a href="mailto:toptiersolutionsny@gmail.com">toptiersolutionsny@gmail.com</a></div>
+        <div class="info-item"><h4>Availability</h4><p>Open 24 / 7</p></div>
+        <div class="info-item" style="border-bottom:none"><h4>Specializations</h4><p style="font-size:1rem;color:var(--ink-80);font-family:var(--font-sans)">Commercial Quotes &middot; Industrial &middot; Residential Care</p></div>
+        <div class="media ratio-3-2" style="margin-top:18px">
+          <iframe title="Top Tier Solutions NY location" width="100%" height="100%" style="border:0;display:block" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+            src="https://www.google.com/maps?q=3129%2070th%20Street%2C%20East%20Elmhurst%2C%20NY%2011370&output=embed"></iframe>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <img src="assets/logo.png" alt="Top Tier Solutions NY" class="foot-logo">
+        <p>Premium commercial cleaning &amp; janitorial services for New York businesses.</p>
+      </div>
+      <div class="foot-col"><h4>Explore</h4><ul><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="services.html">Services</a></li><li><a href="gallery.html">Our Work</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+      <div class="foot-col"><h4>Contact</h4><ul><li>3129 70th Street, East Elmhurst, NY 11370</li><li><a href="tel:+16464893374">(646) 489-3374</a></li><li><a href="mailto:toptiersolutionsny@gmail.com">toptiersolutionsny@gmail.com</a></li></ul></div>
+    </div>
+    <div class="foot-bottom"><span>&copy; 2026 Top Tier Solutions NY Inc.</span><span>Serving NYC, NJ &amp; CT &middot; 24/7</span></div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
