@@ -33,27 +33,56 @@
 </div>
 
 <!-- HERO -->
-<section class="hero2">
-  <div class="hero2-text">
-    <div class="hero2-inner reveal">
-      <h1>Cleaning,<br>composed<br>with <em>care.</em></h1>
-      <p class="lead">Elite janitorial and floor care for New York businesses, meticulous, certified, and quietly reliable.</p>
-      <div class="hero-actions">
-        <a href="gallery.html" class="btn">Explore Our Work <span class="arr">&rarr;</span></a>
-        <a href="contact.html" class="btn btn--ghost">Get a Quote</a>
+<!-- BENTO HERO (scroll-expand) -->
+<section class="bento-hero" id="xhero">
+  <div class="xhero-track">
+    <div class="xhero-sticky">
+      <div class="bento">
+        <div class="bt bt--hero"></div>
+
+        <div class="bt bt--intro">
+          <h2>Elite janitorial &amp; floor care for New York.</h2>
+          <p>Meticulous, certified, and quietly reliable, from daily upkeep to full floor restoration.</p>
+          <a href="gallery.html" class="btn">Explore Our Work <span class="arr">&rarr;</span></a>
+          <span class="bt__trust">MBE &middot; OSHA &middot; EPA &middot; IICRC</span>
+        </div>
+
+        <div class="bt bt--mtn bt--img"><img src="https://static.wixstatic.com/media/cc6c2d_5a971c9ff1d846dbaa6c58193f1f8a40f000.jpg" alt="Floor burnishing"></div>
+
+        <a href="services.html" class="bt bt--explore bt--text bt--beige">
+          <span class="bt__lab">Floor Care <span class="bt__arrow">&rarr;</span></span>
+          <div class="bt__bottom"><h3>Strip, Wax &amp; Polish</h3><p class="bt__sub">Restored shine and polished concrete.</p></div>
+        </a>
+
+        <div class="bt bt--cabin bt--img"><img src="https://static.wixstatic.com/media/cc6c2d_1163ff4bbcbf47239698789fd0e8bab0~mv2.jpg" alt="Polished concrete floor"></div>
+
+        <a href="services.html" class="bt bt--stay bt--text bt--dark">
+          <span class="bt__lab">Janitorial <span class="bt__arrow">&rarr;</span></span>
+          <div class="bt__bottom"><h3>Daily &amp; Porter</h3><p class="bt__sub">Restrooms, lobbies, trash and more.</p></div>
+        </a>
+
+        <div class="bt bt--puffin bt--img"><img src="https://static.wixstatic.com/media/cc6c2d_c99e68ba4ccc4328ab9f398a20f64ca1~mv2.jpeg" alt="Carpet and office cleaning"></div>
+
+        <a href="contact.html" class="bt bt--cuisine bt--text bt--beige">
+          <span class="bt__lab">Always On <span class="bt__arrow">&rarr;</span></span>
+          <div class="bt__bottom"><h3>24/7 Service</h3><p class="bt__sub">Around the clock, across NYC.</p></div>
+        </a>
+
+        <div class="bt bt--food bt--img"><img src="https://static.wixstatic.com/media/cc6c2d_f457d267f73940fbb4ee88d9b9845606f000.jpg" alt="Deep cleaning"></div>
       </div>
-      <div class="hero-trust">MBE &middot; OSHA &middot; EPA &middot; IICRC Certified</div>
+
+      <picture class="xhero-full">
+        <source media="(max-width:860px)" srcset="assets/hero-mobile.jpg">
+        <img src="assets/hero-desktop.jpg" alt="Top Tier Solutions crew cleaning a luxury New York penthouse">
+      </picture>
     </div>
-  </div>
-  <div class="hero2-img">
-    <img src="https://static.wixstatic.com/media/ad7bae0054a7450684bb8d826c2af75d.jpg" alt="A pristine, professionally cleaned commercial office hallway">
   </div>
 </section>
 
 <!-- STATEMENT -->
 <section class="statement">
   <div class="container">
-    <p class="reveal">We don't just clean a space, we restore the way it <em>feels</em> to walk in.</p>
+    <p class="reveal stmt"><span class="w">We</span> <span class="w">don't</span> <span class="w">just</span> <span class="w">clean</span> <span class="w">a</span> <span class="w">space,</span> <span class="w">we</span> <span class="w">restore</span> <span class="w">the</span> <span class="w">way</span> <span class="w">it</span> <span class="w"><em>feels</em></span> <span class="w">to</span> <span class="w">walk</span> <span class="w">in.</span></p>
   </div>
 </section>
 
@@ -77,10 +106,10 @@
 <section class="section--tight">
   <div class="container reveal">
     <div class="statrow">
-      <div class="s"><b>24/7</b><span>Availability</span></div>
-      <div class="s"><b>7+</b><span>Certifications</span></div>
-      <div class="s"><b>3</b><span>States Served</span></div>
-      <div class="s"><b>100%</b><span>Satisfaction Focus</span></div>
+      <div class="s"><b data-count>24/7</b><span>Availability</span></div>
+      <div class="s"><b data-count>7+</b><span>Certifications</span></div>
+      <div class="s"><b data-count>3</b><span>States Served</span></div>
+      <div class="s"><b data-count>100%</b><span>Satisfaction Focus</span></div>
     </div>
   </div>
 </section>
@@ -105,18 +134,25 @@
   </div>
 </section>
 
-<!-- WORK GALLERY LABELED -->
-<section class="section" style="padding-top:20px">
-  <div class="container">
-    <div class="center reveal" style="margin-bottom:56px">
-      <h2 class="title">Spaces we've transformed</h2>
+<!-- HORIZONTAL SCROLL GALLERY -->
+<section class="hgal">
+  <div class="hgal__track">
+    <div class="hgal__sticky">
+      <div class="hgal__rail">
+        <div class="hgal__intro">
+          <h2 class="title">Spaces we've transformed</h2>
+          <p>Keep scrolling, polished concrete, mirror-shine floors, revived carpets.</p>
+        </div>
+        <figure class="hgal__card"><span class="hgal__num">01</span><img src="https://static.wixstatic.com/media/cc6c2d_1163ff4bbcbf47239698789fd0e8bab0~mv2.jpg" alt="Polished concrete floor"><figcaption class="hgal__cap">Polished Concrete</figcaption></figure>
+        <figure class="hgal__card"><span class="hgal__num">02</span><img src="https://static.wixstatic.com/media/cc6c2d_ee76481f4e9a4ce4b07adaf03ead9982~mv2.jpeg" alt="Stripped and waxed tiles"><figcaption class="hgal__cap">Strip &amp; Wax</figcaption></figure>
+        <figure class="hgal__card"><span class="hgal__num">03</span><img src="https://static.wixstatic.com/media/cc6c2d_84cfd45495a04f629fe3abff47a2f271f000.jpg" alt="Carpet extraction"><figcaption class="hgal__cap">Carpet Revival</figcaption></figure>
+        <figure class="hgal__card"><span class="hgal__num">04</span><img src="https://static.wixstatic.com/media/cc6c2d_5a971c9ff1d846dbaa6c58193f1f8a40f000.jpg" alt="Floor burnishing"><figcaption class="hgal__cap">Floor Burnishing</figcaption></figure>
+        <div class="hgal__end">
+          <h3>Want your space to look like this?</h3>
+          <a href="gallery.html" class="btn">View Full Gallery <span class="arr">&rarr;</span></a>
+        </div>
+      </div>
     </div>
-    <div class="worklab reveal">
-      <figure><div class="media"><img src="https://static.wixstatic.com/media/cc6c2d_1163ff4bbcbf47239698789fd0e8bab0~mv2.jpg" alt="Polished concrete floor"></div><figcaption>Polished Concrete<span class="u"></span></figcaption></figure>
-      <figure><div class="media"><img src="https://static.wixstatic.com/media/cc6c2d_ee76481f4e9a4ce4b07adaf03ead9982~mv2.jpeg" alt="Stripped and waxed lobby tiles"></div><figcaption>Strip &amp; Wax<span class="u"></span></figcaption></figure>
-      <figure><div class="media"><img src="https://static.wixstatic.com/media/cc6c2d_84cfd45495a04f629fe3abff47a2f271f000.jpg" alt="Carpet extraction"></div><figcaption>Carpet Revival<span class="u"></span></figcaption></figure>
-    </div>
-    <div class="center reveal" style="margin-top:50px"><a href="gallery.html" class="btn btn--ghost">View Full Gallery <span class="arr">&rarr;</span></a></div>
   </div>
 </section>
 
@@ -148,7 +184,7 @@
         <a href="services.html" class="btn btn--ghost">View All Services <span class="arr">&rarr;</span></a>
       </div>
       <div class="reveal media ratio-3-2">
-        <img src="https://static.wixstatic.com/media/cc6c2d_c99e68ba4ccc4328ab9f398a20f64ca1~mv2.jpeg" alt="Detailed commercial floor care in action">
+        <img data-parallax="0.1" src="https://static.wixstatic.com/media/cc6c2d_c99e68ba4ccc4328ab9f398a20f64ca1~mv2.jpeg" alt="Detailed commercial floor care in action">
       </div>
     </div>
   </div>

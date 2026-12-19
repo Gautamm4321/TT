@@ -7,9 +7,44 @@
 <meta name="description" content="Commercial cleaning, floor stripping & waxing, concrete polishing, porter service, deep & post-construction cleaning, and carpet extraction for NYC businesses.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="icon" type="image/png" href="assets/logo.png">
 <link rel="stylesheet" href="css/style.css">
+<style>
+  #lx-svc{--ink:#E8DCC8;--panel:#000000;--brass:#C9A96A;position:relative;background:transparent;color:var(--ink);overflow:visible}
+  #lx-svc .lx__track{position:relative;height:calc(var(--n)*100svh)}
+  #lx-svc .lx__stage{position:sticky;top:0;height:100svh;display:grid;place-items:center;overflow:hidden}
+  #lx-svc .lx__frame{position:relative;width:100vw;height:100svh;display:grid;grid-template-columns:1fr 1fr}
+  #lx-svc .lx__side{position:relative;overflow:hidden;perspective:1600px;perspective-origin:50% 50%}
+  #lx-svc .lx__face{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;transform-style:preserve-3d;will-change:transform;visibility:hidden}
+  #lx-svc .lx__face.is-on{visibility:visible}
+  #lx-svc .lx__face--img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+  #lx-svc .lx__veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.40),rgba(0,0,0,.12) 42%,rgba(0,0,0,.58))}
+  #lx-svc .lx__big{position:absolute;left:0;right:0;top:50%;translate:0 -50%;padding:0 2rem;text-align:center;font-family:"Cormorant Garamond",serif;font-weight:600;font-size:clamp(2.8rem,4.4vw,6.2rem);line-height:1;letter-spacing:.06em;text-transform:uppercase;color:#fff;text-shadow:0 2px 36px rgba(0,0,0,.45)}
+  #lx-svc .lx__shade{position:absolute;inset:0;background:#000;opacity:0;pointer-events:none}
+  #lx-svc .lx__face--panel{background:var(--panel)}
+  #lx-svc .lx__panel{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:calc(94px + 1rem) 9% 4rem;gap:1.8rem}
+  #lx-svc .lx__eye{margin:0;font:600 .82rem/1 "Inter",sans-serif;letter-spacing:.3em;text-transform:uppercase;color:#E8DCC8}
+  #lx-svc .lx__eye span{color:#E8DCC8}
+  #lx-svc .lx__title{margin:0;font-family:"Cormorant Garamond",serif;font-weight:600;font-size:clamp(2.4rem,3vw,3.8rem);line-height:1.08;color:var(--ink)}
+  #lx-svc .lx__text{margin:0;max-width:44ch;font-size:1.12rem;line-height:1.7;color:#E8DCC8}
+  #lx-svc .lx__btn{display:inline-flex;align-items:center;gap:.8rem;margin-top:.6rem;padding-bottom:.5rem;border-bottom:1px solid currentColor;color:var(--ink);text-decoration:none;font:600 .8rem/1 "Inter",sans-serif;letter-spacing:.22em;text-transform:uppercase}
+  #lx-svc .lx__btn svg{width:1.5rem;transition:transform .4s ease}
+  #lx-svc .lx__btn:hover svg{transform:translateX(5px)}
+  #lx-svc .lx__dots{position:absolute;left:50%;bottom:2rem;translate:-50% 0;display:flex;gap:.8rem;z-index:3}
+  #lx-svc .lx__dots span{width:2.2rem;height:2px;background:rgba(255,255,255,.3);transition:background .3s}
+  #lx-svc .lx__dots span.is-on{background:#fff}
+  #lx-svc .lx__hint{position:absolute;left:50%;bottom:3.4rem;translate:-50% 0;z-index:3;font:600 .66rem/1 "Inter",sans-serif;letter-spacing:.26em;text-transform:uppercase;color:rgba(244,236,221,.6)}
+  @media(max-width:749px){
+    #lx-svc .lx__frame{grid-template-columns:1fr;grid-template-rows:50% 50%}
+    #lx-svc .lx__big{font-size:2.8rem}
+    #lx-svc .lx__panel{padding:1.8rem 8% 3.4rem;gap:1.1rem}
+    #lx-svc .lx__title{font-size:2.1rem}
+    #lx-svc .lx__text{font-size:1rem}
+    #lx-svc .lx__dots{bottom:1.3rem}
+    #lx-svc .lx__hint{display:none}
+  }
+</style>
 </head>
 <body>
 
@@ -17,8 +52,8 @@
   <div class="container nav">
     <a href="index.html" class="brand"><img src="assets/logo.png" alt="Top Tier Solutions NY Janitorial Services"></a>
     <nav class="nav-group">
+      <a href="index.html" class="nav-pill">Home</a>
       <a href="about.html" class="nav-pill">About</a>
-      <a href="services.html" class="nav-pill active">Services</a>
       <a href="gallery.html" class="nav-pill">Our Work</a>
     </nav>
     <div class="nav-right">
@@ -29,101 +64,87 @@
 </header>
 
 <div class="mobile-menu">
-  <a href="about.html">About</a><a href="services.html">Services</a><a href="gallery.html">Our Work</a><a href="contact.html">Contact</a>
+  <a href="index.html">Home</a><a href="about.html">About</a><a href="gallery.html">Our Work</a><a href="contact.html">Contact</a>
 </div>
 
-<section class="pagehero">
-  <div class="container reveal">
-    <div class="crumb">Home &nbsp;/&nbsp; Services</div>
-    <h1>Our services</h1>
-    <p class="lead">A complete range of commercial cleaning and floor care, each delivered to the same elevated, certified standard.</p>
+<!-- SERVICES CUBE SCROLL (alternating img / content) -->
+<section class="lx" id="lx-svc" style="--n:6">
+  <div class="lx__track">
+    <div class="lx__stage">
+      <div class="lx__frame">
+
+        <!-- LEFT SIDE -->
+        <div class="lx__side lx__side--a">
+          <!-- 01 img -->
+          <div class="lx__face lx__face--a lx__face--img" data-i="0"><img src="https://static.wixstatic.com/media/11062b_bd4cf07de78546c39a6f362c57505476~mv2.jpg" alt=""><span class="lx__veil"></span><span class="lx__big">General<br>Cleaning</span><span class="lx__shade"></span></div>
+          <!-- 02 content -->
+          <div class="lx__face lx__face--a lx__face--panel" data-i="1"><div class="lx__panel">
+            <p class="lx__eye">Our Services <span>&middot; 02 / 06</span></p>
+            <h2 class="lx__title">Floor Stripping &amp; Waxing</h2>
+            <p class="lx__text">Built-up wax and finish safely removed, then a high-quality protective coating restored. Extends floor life and eases upkeep. Ideal for VCT &amp; linoleum.</p>
+            <a class="lx__btn" href="contact.html">Request a Quote <svg viewBox="0 0 16 12" fill="none" aria-hidden="true"><path d="M1 6h14M10 1l5 5-5 5" stroke="currentColor" stroke-width="1.2"/></svg></a>
+          </div><span class="lx__shade"></span></div>
+          <!-- 03 img -->
+          <div class="lx__face lx__face--a lx__face--img" data-i="2"><img src="https://static.wixstatic.com/media/cc6c2d_1163ff4bbcbf47239698789fd0e8bab0~mv2.jpg" alt=""><span class="lx__veil"></span><span class="lx__big">Concrete</span><span class="lx__shade"></span></div>
+          <!-- 04 content -->
+          <div class="lx__face lx__face--a lx__face--panel" data-i="3"><div class="lx__panel">
+            <p class="lx__eye">Our Services <span>&middot; 04 / 06</span></p>
+            <h2 class="lx__title">Porter Service</h2>
+            <p class="lx__text">On-site upkeep for high-traffic spaces: restroom restocking, trash and recycling, lobby and breakroom care, spill response and light exterior cleaning.</p>
+            <a class="lx__btn" href="contact.html">Request a Quote <svg viewBox="0 0 16 12" fill="none" aria-hidden="true"><path d="M1 6h14M10 1l5 5-5 5" stroke="currentColor" stroke-width="1.2"/></svg></a>
+          </div><span class="lx__shade"></span></div>
+          <!-- 05 img -->
+          <div class="lx__face lx__face--a lx__face--img" data-i="4"><img src="https://static.wixstatic.com/media/cc6c2d_f457d267f73940fbb4ee88d9b9845606f000.jpg" alt=""><span class="lx__veil"></span><span class="lx__big">Deep<br>Clean</span><span class="lx__shade"></span></div>
+          <!-- 06 content -->
+          <div class="lx__face lx__face--a lx__face--panel" data-i="5"><div class="lx__panel">
+            <p class="lx__eye">Our Services <span>&middot; 06 / 06</span></p>
+            <h2 class="lx__title">Carpet Cleaning &amp; Extraction</h2>
+            <p class="lx__text">Hot-water extraction that lifts embedded soil, removes stains and odors, and improves indoor air quality, with quick-drying methods.</p>
+            <a class="lx__btn" href="contact.html">Request a Quote <svg viewBox="0 0 16 12" fill="none" aria-hidden="true"><path d="M1 6h14M10 1l5 5-5 5" stroke="currentColor" stroke-width="1.2"/></svg></a>
+          </div><span class="lx__shade"></span></div>
+        </div>
+
+        <!-- RIGHT SIDE -->
+        <div class="lx__side lx__side--b">
+          <!-- 01 content -->
+          <div class="lx__face lx__face--b lx__face--panel" data-i="0"><div class="lx__panel">
+            <p class="lx__eye">Our Services <span>&middot; 01 / 06</span></p>
+            <h2 class="lx__title">General Commercial Cleaning</h2>
+            <p class="lx__text">Dusting, vacuuming, mopping, sanitizing high-touch surfaces, restrooms and kitchens, and waste removal, done thoroughly on every visit.</p>
+            <a class="lx__btn" href="contact.html">Request a Quote <svg viewBox="0 0 16 12" fill="none" aria-hidden="true"><path d="M1 6h14M10 1l5 5-5 5" stroke="currentColor" stroke-width="1.2"/></svg></a>
+          </div><span class="lx__shade"></span></div>
+          <!-- 02 img -->
+          <div class="lx__face lx__face--b lx__face--img" data-i="1"><img src="https://static.wixstatic.com/media/cc6c2d_5a971c9ff1d846dbaa6c58193f1f8a40f000.jpg" alt=""><span class="lx__veil"></span><span class="lx__big">Strip<br>&amp; Wax</span><span class="lx__shade"></span></div>
+          <!-- 03 content -->
+          <div class="lx__face lx__face--b lx__face--panel" data-i="2"><div class="lx__panel">
+            <p class="lx__eye">Our Services <span>&middot; 03 / 06</span></p>
+            <h2 class="lx__title">Concrete Polishing</h2>
+            <p class="lx__text">Dull, stained concrete transformed into a clean, bright, high-gloss surface, easy to maintain and built for heavy daily foot traffic.</p>
+            <a class="lx__btn" href="contact.html">Request a Quote <svg viewBox="0 0 16 12" fill="none" aria-hidden="true"><path d="M1 6h14M10 1l5 5-5 5" stroke="currentColor" stroke-width="1.2"/></svg></a>
+          </div><span class="lx__shade"></span></div>
+          <!-- 04 img -->
+          <div class="lx__face lx__face--b lx__face--img" data-i="3"><img src="https://static.wixstatic.com/media/cc6c2d_c99e68ba4ccc4328ab9f398a20f64ca1~mv2.jpeg" alt=""><span class="lx__veil"></span><span class="lx__big">Porter<br>Service</span><span class="lx__shade"></span></div>
+          <!-- 05 content -->
+          <div class="lx__face lx__face--b lx__face--panel" data-i="4"><div class="lx__panel">
+            <p class="lx__eye">Our Services <span>&middot; 05 / 06</span></p>
+            <h2 class="lx__title">Deep &amp; Post-Construction</h2>
+            <p class="lx__text">Top-to-bottom detailing, grout to vents, plus HEPA-vacuumed post-construction cleanup that leaves a space genuinely move-in ready.</p>
+            <a class="lx__btn" href="contact.html">Request a Quote <svg viewBox="0 0 16 12" fill="none" aria-hidden="true"><path d="M1 6h14M10 1l5 5-5 5" stroke="currentColor" stroke-width="1.2"/></svg></a>
+          </div><span class="lx__shade"></span></div>
+          <!-- 06 img -->
+          <div class="lx__face lx__face--b lx__face--img" data-i="5"><img src="https://static.wixstatic.com/media/cc6c2d_84cfd45495a04f629fe3abff47a2f271f000.jpg" alt=""><span class="lx__veil"></span><span class="lx__big">Carpet<br>Care</span><span class="lx__shade"></span></div>
+        </div>
+
+        <div class="lx__dots" aria-hidden="true"><span data-i="0"></span><span data-i="1"></span><span data-i="2"></span><span data-i="3"></span><span data-i="4"></span><span data-i="5"></span></div>
+      </div>
+    </div>
   </div>
 </section>
 
-<!-- SERVICE LIST (alternating) -->
-<section class="section">
-  <div class="container" style="display:grid;gap:90px">
-
-    <!-- 1 -->
-    <div class="split split--wide reveal" id="general">
-      <div class="media ratio-3-2"><img src="https://static.wixstatic.com/media/11062b_bd4cf07de78546c39a6f362c57505476~mv2.jpg" alt="General commercial cleaning"></div>
-      <div>
-        <span class="eyebrow">01 · Janitorial</span>
-        <h2 class="title">General Commercial Cleaning</h2>
-        <p style="margin:18px 0 20px">The everyday backbone of a professional space, handled thoroughly and consistently.</p>
-        <ul style="display:grid;gap:10px">
-          <li style="display:flex;gap:10px"><span style="color:var(--brass)">&#10003;</span> Dusting, vacuuming, mopping &amp; mirror cleaning</li>
-          <li style="display:flex;gap:10px"><span style="color:var(--brass)">&#10003;</span> Countertops, backsplashes &amp; appliance exteriors</li>
-          <li style="display:flex;gap:10px"><span style="color:var(--brass)">&#10003;</span> Sanitizing toilets, showers, sinks &amp; high-touch surfaces</li>
-          <li style="display:flex;gap:10px"><span style="color:var(--brass)">&#10003;</span> Waste removal &amp; detailed cleaning behind furniture</li>
-        </ul>
-      </div>
-    </div>
-
-    <!-- 2 -->
-    <div class="split split--wide reveal" id="floor" style="direction:rtl">
-      <div style="direction:ltr" class="media ratio-3-2"><img src="https://static.wixstatic.com/media/cc6c2d_5a971c9ff1d846dbaa6c58193f1f8a40f000.jpg" alt="Floor stripping and waxing"></div>
-      <div style="direction:ltr">
-        <span class="eyebrow">02 · Floor Care</span>
-        <h2 class="title">Floor Stripping &amp; Waxing</h2>
-        <p style="margin:18px 0 20px">We restore the shine, durability, and professional appearance of hard-surface floors. Built-up wax, dirt, and finish are safely removed, then a high-quality protective finish is applied, improving looks, extending floor life, and making routine cleaning easier. Ideal for VCT, linoleum, and other commercial hard floors.</p>
-      </div>
-    </div>
-
-    <!-- 3 -->
-    <div class="split split--wide reveal" id="concrete">
-      <div class="media ratio-3-2"><img src="https://static.wixstatic.com/media/cc6c2d_1163ff4bbcbf47239698789fd0e8bab0~mv2.jpg" alt="Polished concrete floor"></div>
-      <div>
-        <span class="eyebrow">03 · Floor Care</span>
-        <h2 class="title">Concrete Polishing</h2>
-        <p style="margin:18px 0 20px">We transform dull, stained concrete into a clean, high-gloss surface that reflects light and brightens the whole space. The result is safer, more professional, easy to maintain, and built to handle daily foot traffic in busy commercial environments.</p>
-      </div>
-    </div>
-
-    <!-- 4 -->
-    <div class="split split--wide reveal" id="porter" style="direction:rtl">
-      <div style="direction:ltr" class="media ratio-3-2"><img src="https://static.wixstatic.com/media/cc6c2d_c99e68ba4ccc4328ab9f398a20f64ca1~mv2.jpeg" alt="Porter service"></div>
-      <div style="direction:ltr">
-        <span class="eyebrow">04 · Janitorial</span>
-        <h2 class="title">Porter Service</h2>
-        <p style="margin:18px 0 20px">On-site, ongoing upkeep that keeps high-traffic spaces presentable all day long.</p>
-        <ul style="display:grid;gap:10px">
-          <li style="display:flex;gap:10px"><span style="color:var(--brass)">&#10003;</span> Restroom monitoring, cleaning &amp; restocking</li>
-          <li style="display:flex;gap:10px"><span style="color:var(--brass)">&#10003;</span> Trash &amp; recycling removal</li>
-          <li style="display:flex;gap:10px"><span style="color:var(--brass)">&#10003;</span> Breakroom, lobby &amp; entryway care</li>
-          <li style="display:flex;gap:10px"><span style="color:var(--brass)">&#10003;</span> Spill response &amp; light exterior cleaning</li>
-        </ul>
-      </div>
-    </div>
-
-    <!-- 5 -->
-    <div class="split split--wide reveal" id="deep">
-      <div class="media ratio-3-2"><img src="https://static.wixstatic.com/media/cc6c2d_f457d267f73940fbb4ee88d9b9845606f000.jpg" alt="Deep cleaning"></div>
-      <div>
-        <span class="eyebrow">05 · Specialized</span>
-        <h2 class="title">Deep &amp; Post-Construction Cleaning</h2>
-        <p style="margin:18px 0 20px">Our deep clean covers every detail, grout, appliances, baseboards, vents, and cabinet interiors. For newly built or renovated spaces, our post-construction service removes debris, clears fine dust with HEPA vacuums, and delivers a final detailed clean so the space is genuinely move-in ready.</p>
-      </div>
-    </div>
-
-    <!-- 6 -->
-    <div class="split split--wide reveal" id="carpet" style="direction:rtl">
-      <div style="direction:ltr" class="media ratio-3-2"><img src="https://static.wixstatic.com/media/cc6c2d_84cfd45495a04f629fe3abff47a2f271f000.jpg" alt="Carpet cleaning and extraction"></div>
-      <div style="direction:ltr">
-        <span class="eyebrow">06 · Specialized</span>
-        <h2 class="title">Carpet Cleaning &amp; Extraction</h2>
-        <p style="margin:18px 0 20px">Professional hot-water extraction lifts embedded soil, removes stains and odors, and improves indoor air quality. Pre-treatment and quick-drying methods leave carpets fresh, revived, and back in service fast.</p>
-      </div>
-    </div>
-
-  </div>
-</section>
-
-<!-- EXTRA SERVICES STRIP -->
-<section class="section--tight">
+<!-- EXTRAS -->
+<section class="section--tight" style="padding-top:70px">
   <div class="container">
     <div class="center reveal" style="max-width:560px;margin:0 auto 46px">
-      <span class="eyebrow center">And More</span>
       <h2 class="title">Specialized &amp; one-off projects</h2>
     </div>
     <div class="grid cols-3">
@@ -134,10 +155,11 @@
   </div>
 </section>
 
+<!-- CTA -->
 <section class="section" style="padding-top:20px">
   <div class="container reveal">
     <div class="cta-band">
-      <span class="eyebrow center" style="color:var(--beige-400)">Tailored To Your Space</span>
+      <span class="eyebrow center" style="color:#E8DCC8">Tailored To Your Space</span>
       <h2 class="title">Not sure what you need?</h2>
       <p>Tell us about your facility and we'll recommend the right mix of services, and give you a clear, professional quote.</p>
       <a href="contact.html" class="btn">Request a Consultation <span class="arr">&rarr;</span></a>
@@ -160,5 +182,43 @@
 </footer>
 
 <script src="js/main.js"></script>
+<script>
+(function(){
+  var sec=document.getElementById('lx-svc'); if(!sec) return;
+  var track=sec.querySelector('.lx__track');
+  var A=sec.querySelectorAll('.lx__face--a'), B=sec.querySelectorAll('.lx__face--b');
+  var dots=sec.querySelectorAll('.lx__dots span');
+  var n=A.length, raf=0, cur=-1; if(!n) return;
+  function shape(f){var i=Math.floor(f),t=f-i,h=.22; t=t<h?0:t>1-h?1:(t-h)/(1-2*h); t=t*t*(3-2*t); return i+t;}
+  function face(el,d,axis,dir,size){
+    var ad=Math.abs(d);
+    if(ad>=1){el.classList.remove('is-on');return;}
+    el.classList.add('is-on');
+    var ang=d*90*dir, z=-size/2;
+    el.style.transform='translateZ('+z+'px) rotate'+axis+'('+ang+'deg) translateZ('+(-z)+'px)';
+    var sh=el.querySelector('.lx__shade'); if(sh) sh.style.opacity=(ad*.7).toFixed(3);
+    el.style.pointerEvents=ad<.5?'auto':'none';
+  }
+  function render(){
+    raf=0;
+    var r=track.getBoundingClientRect(), vh=window.innerHeight;
+    var p=Math.min(1,Math.max(0,-r.top/Math.max(1,r.height-vh)));
+    var f=shape(p*(n-1)*0.9999);
+    var mobile=window.innerWidth<750;
+    var sideA=A[0].parentNode.getBoundingClientRect(), sideB=B[0].parentNode.getBoundingClientRect();
+    for(var i=0;i<n;i++){
+      var d=i-f;
+      if(mobile){ face(A[i],d,'Y',-1,sideA.width); face(B[i],d,'Y',1,sideB.width); }
+      else{ face(A[i],d,'X',-1,sideA.height); face(B[i],d,'X',1,sideB.height); }
+    }
+    var k=Math.round(f);
+    if(k!==cur){cur=k; for(var j=0;j<dots.length;j++) dots[j].classList.toggle('is-on',j===k);}
+  }
+  function req(){ if(!raf) raf=requestAnimationFrame(render); }
+  window.addEventListener('scroll',req,{passive:true});
+  window.addEventListener('resize',req);
+  render();
+})();
+</script>
 </body>
 </html>
